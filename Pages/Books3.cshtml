@@ -1,0 +1,27 @@
+﻿@page
+@model BookStore.Pages.Books3Model
+
+<h2>Book Issue</h2>
+
+<form method="post">
+
+    <label>Select Books</label>
+
+    <br /><br />
+
+    <select asp-for="SelectedBookIds"
+            asp-items="Model.BookOptions"
+            multiple
+            size="5"
+            class="form-control">
+    </select>
+
+    <br /><br />
+
+    <button type="submit">
+        Click Book Issue
+    </button>
+
+    <p style="color:red">@Model.Message</p>
+
+</form>

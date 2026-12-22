@@ -1,0 +1,36 @@
+﻿@page
+@model BookStore.Pages.IssueBookModel
+
+<h2>Student Book Issue Form</h2>
+
+<form method="post">
+
+    <input type="hidden" asp-for="BookId" />
+
+    <div>
+        <label>Book Name</label>
+        <input value="@Model.BookName" readonly />
+    </div>
+
+    <div>
+        <label>Student Name</label>
+        <input asp-for="StudentName" />
+    </div>
+
+    <div>
+        <label>Class</label>
+        <input asp-for="ClassName" />
+    </div>
+
+    <div>
+        <label>Roll No</label>
+        <input asp-for="RollNo" />
+    </div>
+
+    <br />
+
+    <button type="submit">Save</button>
+
+</form>
+
+<p>@Model.Message</p>
